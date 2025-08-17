@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "evaluator": "ollama-llama3.2:latest",
+    "total": 5,
+    "passed": 5,
+    "pass_rate": 100.0,
+    "timestamp": "2025-08-16T14:08:40.723266"
+  },
+  "results": [
+    {
+      "test_id": 1,
+      "score": 0.95,
+      "input": "Hello Team!\nNeed details on the\nLemont,\nIL\nto\nNorfolk, VA\n,\n08/12/2025\nPowered by\nNumeo",
+      "expected": "Hello Team!\nNeed details on the Lemont, IL to Norfolk, VA, 08/12/2025",
+      "cleaned": "Hello Team!\nNeed details on the\nLemont,\nIL\nto\nNorfolk, VA\n,\n08/12/2025\nPowered by\nNumeo",
+      "passed": true,
+      "identical": false,
+      "differences": [
+        "Line count: cleaned=10 vs expected=2",
+        "Line 2: 'Need details on the' \u2260 'Need details on the Lemont, IL to Norfolk, VA, 08/12/2025'"
+      ]
+    },
+    {
+      "test_id": 2,
+      "score": 0.9,
+      "input": "PU Lockport, IL 08/12 FCFS 09:00 - 16:00\nDEL Beloit, WI 08/12 20:00 Amazon\n40.000 lbs of home supplies, clean,\nLet me know if\nthis\nworks\nfor\nyou\nand\nyour absolute best rate\nPU Lockport, IL 08/11 FCFS 09:00 - 16:00\nDEL Ft Wayne, IN 08/12 21:00 Amazon\n40.000 lbs of home supplies, clean\nLet me know if\nthis\nworks\nfor\nyou\nand\nyour absolute best rate\nPU Lockport, IL 08/11 FCFS 09:00 - 16:00\nDEL Ft Wayne, IN 08/12 22:00 Amazon\n40.000 lbs of home supplies, clean\nLet me know if\nthis\nworks\nfor\nyou\nand\nyour absolute best rate\nPU Lockport, IL 08/12 FCFS 09:00 - 16:00\nDEL Kansas City, KS 08/13 08:00\n40.000 lbs of home supplies, clean\nLet me know if\nthis\nworks\nfor\nyou\nand\nyour absolute best rate\nOn Tue, Aug 12, 2025 at 4:53\u202fPM jacob jacob222 <\njacobdispatcherone@gmail.com\n> wrote:\nHello Team!\nNeed details on the\nHomer Glen, IL\nto\nFt Wayne, IN\n,\n08/12/2025\nPowered by\nNumeo\n--\nDownload\nAdd to Drive\nSave to Photos\nPower Freight Company\n1917 TANGLEWOOD DR UNIT 3B, GLENVIEW, IL, 60025\nEmail:\ninfo@powerfreightco.com\nDirect: (847) 585-3368\nMC#\n1599447",
+      "expected": "PU Lockport, IL 08/12 FCFS 09:00 - 16:00\nDEL Beloit, WI 08/12 20:00 Amazon\n40.000 lbs of home supplies, clean,\nLet me know if this works for you and your absolute best rate\nPU Lockport, IL 08/11 FCFS 09:00 - 16:00\nDEL Ft Wayne, IN 08/12 21:00 Amazon\n40.000 lbs of home supplies, clean\nLet me know if this works for you and your absolute best rate\nPU Lockport, IL 08/11 FCFS 09:00 - 16:00\nDEL Ft Wayne, IN 08/12 22:00 Amazon\n40.000 lbs of home supplies, clean\nLet me know if this works for you and your absolute best rate\nPU Lockport, IL 08/12 FCFS 09:00 - 16:00\nDEL Kansas City, KS 08/13 08:00\n40.000 lbs of home supplies, clean\nLet me know if this works for you and your absolute best rate",
+      "cleaned": "PU Lockport, IL 08/12 FCFS 09:00 - 16:00\nDEL Beloit, WI 08/12 20:00 Amazon\n40.000 lbs of home supplies, clean,\nLet me know if\nthis\nworks\nfor\nyou\nand\nyour absolute best rate\nPU Lockport, IL 08/11 FCFS 09:00 - 16:00\nDEL Ft Wayne, IN 08/12 21:00 Amazon\n40.000 lbs of home supplies, clean\nLet me know if\nthis\nworks\nfor\nyou\nand\nyour absolute best rate\nPU Lockport, IL 08/11 FCFS 09:00 - 16:00\nDEL Ft Wayne, IN 08/12 22:00 Amazon\n40.000 lbs of home supplies, clean\nLet me know if\nthis\nworks\nfor\nyou\nand\nyour absolute best rate\nPU Lockport, IL 08/12 FCFS 09:00 - 16:00\nDEL Kansas City, KS 08/13 08:00\n40.000 lbs of home supplies, clean\nLet me know if\nthis\nworks\nfor\nyou\nand\nyour absolute best rate\nOn Tue, Aug 12, 2025 at 4:53\u202fPM jacob jacob222 <\njacobdispatcherone@gmail.com\n> wrote:\nHello Team!\nNeed details on the\nHomer Glen, IL\nto\nFt Wayne, IN\n,\n08/12/2025\nPowered by\nNumeo\n--\nDownload\nAdd to Drive\nSave to Photos\nPower Freight Company\n1917 TANGLEWOOD DR UNIT 3B, GLENVIEW, IL, 60025\nEmail:\ninfo@powerfreightco.com\nDirect: (847) 585-3368\nMC#\n1599447",
+      "passed": true,
+      "identical": false,
+      "differences": [
+        "Line count: cleaned=63 vs expected=16",
+        "Line 4: 'Let me know if' \u2260 'Let me know if this works for you and your absolute best rate'",
+        "Line 5: 'this' \u2260 'PU Lockport, IL 08/11 FCFS 09:00 - 16:00'",
+        "Line 6: 'works' \u2260 'DEL Ft Wayne, IN 08/12 21:00 Amazon'",
+        "Line 7: 'for' \u2260 '40.000 lbs of home supplies, clean'",
+        "Line 8: 'you' \u2260 'Let me know if this works for you and your absolute best rate'",
+        "Line 9: 'and' \u2260 'PU Lockport, IL 08/11 FCFS 09:00 - 16:00'",
+        "Line 10: 'your absolute best rate' \u2260 'DEL Ft Wayne, IN 08/12 22:00 Amazon'",
+        "Line 11: 'PU Lockport, IL 08/11 FCFS 09:00 - 16:00' \u2260 '40.000 lbs of home supplies, clean'",
+        "Line 12: 'DEL Ft Wayne, IN 08/12 21:00 Amazon' \u2260 'Let me know if this works for you and your absolute best rate'",
+        "Line 13: '40.000 lbs of home supplies, clean' \u2260 'PU Lockport, IL 08/12 FCFS 09:00 - 16:00'",
+        "Line 14: 'Let me know if' \u2260 'DEL Kansas City, KS 08/13 08:00'",
+        "Line 15: 'this' \u2260 '40.000 lbs of home supplies, clean'",
+        "Line 16: 'works' \u2260 'Let me know if this works for you and your absolute best rate'"
+      ]
+    },
+    {
+      "test_id": 3,
+      "score": 0.95,
+      "input": "Hello Team!\nNeed details on the\nEnnis, TX\nto\nHarrisonville, MO\n,\n08/12/2025\nPowered by\nNumeo",
+      "expected": "Hello Team!\nNeed details on the Ennis, TX to Harrisonville, MO, 08/12/2025",
+      "cleaned": "Hello Team!\nNeed details on the\nEnnis, TX\nto\nHarrisonville, MO\n,\n08/12/2025\nPowered by\nNumeo",
+      "passed": true,
+      "identical": false,
+      "differences": [
+        "Line count: cleaned=9 vs expected=2",
+        "Line 2: 'Need details on the' \u2260 'Need details on the Ennis, TX to Harrisonville, MO, 08/12/2025'"
+      ]
+    },
+    {
+      "test_id": 4,
+      "score": 0.95,
+      "input": "Hello Team!\nNeed details on the\nBridgeview, IL\nto\nSpartanburg, SC\n,\n08/12/2025\nPowered by\nNumeo",
+      "expected": "Hello Team!\nNeed details on the Bridgeview, IL to Spartanburg, SC, 08/12/2025",
+      "cleaned": "Hello Team!\nNeed details on the\nBridgeview, IL\nto\nSpartanburg, SC\n,\n08/12/2025\nPowered by\nNumeo",
+      "passed": true,
+      "identical": false,
+      "differences": [
+        "Line count: cleaned=9 vs expected=2",
+        "Line 2: 'Need details on the' \u2260 'Need details on the Bridgeview, IL to Spartanburg, SC, 08/12/2025'"
+      ]
+    },
+    {
+      "test_id": 5,
+      "score": 0.95,
+      "input": "Hello Team!\nNeed details on the\nWoodridge, IL\nto\nPittsburgh, PA\n,\n08/12/2025\nPowered by\nNumeo",
+      "expected": "Hello Team!\nNeed details on the Woodridge, IL to Pittsburgh, PA, 08/12/2025",
+      "cleaned": "Hello Team!\nNeed details on the\nWoodridge, IL\nto\nPittsburgh, PA\n,\n08/12/2025\nPowered by\nNumeo",
+      "passed": true,
+      "identical": false,
+      "differences": [
+        "Line count: cleaned=9 vs expected=2",
+        "Line 2: 'Need details on the' \u2260 'Need details on the Woodridge, IL to Pittsburgh, PA, 08/12/2025'"
+      ]
+    }
+  ]
+}
